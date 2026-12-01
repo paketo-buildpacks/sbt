@@ -92,12 +92,12 @@ api = "0.7"
     id = "sbt"
     name = "Scala SBT"
     purl = "pkg:generic/sbt@2.0.6"
-    sha256 = "a797e1d940260c9d6e8a0a434ff8fc3247c1b711d2cf302bae62ae243293fe55"
-    source = "https://github.com/sbt/sbt/archive/refs/tags/v2.0.12.tar.gz"
-    source-sha256 = "ccc0c2553b5c04df69323e5165bb14fa424de23ea0248d4bf685f41cfd4f5067"
+    sha256 = "e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64"
+    source = "https://github.com/sbt/sbt/archive/refs/tags/v2.1.2.tar.gz"
+    source-sha256 = "a8980c07a7e7aec43b5de291e5092c4f9390074bd2730dd64a7be809bd7753ef"
     stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
-    uri = "https://github.com/sbt/sbt/releases/download/v2.0.12/sbt-2.0.12.tgz"
-    version = "2.0.12"
+    uri = "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz"
+    version = "2.1.2"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
